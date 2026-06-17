@@ -1,0 +1,15 @@
+services:
+  - type: web
+    name: github-analyzer
+    env: node
+    buildCommand: npm install
+    startCommand: npm start
+    envVars:
+      - key: DB_HOST
+        value: mysql-2845080-bhuvanasai578-4b8b.e.aivencloud.com
+      - key: DB_PORT
+        value: 13617
+      - key: DB_USER
+        value: avnadmin
+      - key: DB_NAME
+        value: defaultdb
